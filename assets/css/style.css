@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    background-color: silver;
+}
+
+div {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+button{
+
+    border: 4px solid black;
+    width: 100px;
+    height: 50px;
+    font-size: 50px;
+
+}
+
+input {
+
+    border: none;
+    height: 50px;
+    text-align: center;
+    font-size: 30px;
+}
+
+.decrease {
+
+    background-color: crimson;
+
+}
+
+.increase {
+    background-color: greenyellow;
+}
